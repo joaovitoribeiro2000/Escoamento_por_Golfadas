@@ -2,7 +2,7 @@
 
 Laboratório digital para explorar o escoamento bifásico gás-líquido em tubo, com visualização 3D do regime *slug* (bolha de Taylor + golfada de líquido), gráficos de grupos adimensionais e uma aba de análise dimensional pelo Teorema Π.
 
-**Acesse online:** https://joaovitoribeiro2000.github.io/escoamento_bifasico/
+**Acesse online:**  https://joaovitoribeiro2000.github.io/Escoamento_por_Golfadas/
 
 > Se o seu repositório tiver outro nome, ajuste o endereço acima.
 
